@@ -1,0 +1,166 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>Página de Blog</title>
+</head>
+
+<body>
+
+ <nav>
+        <div class="logo">
+            <img src="assets/logo.png.jpeg" alt="Logo">
+            <a href="index.html">Portafolio profesional</a>
+        </div>
+        <div class="nav-links">
+            <a class="selected" href="principal.html">Inicio</a>
+            <a href="works.html">Trabajos</a>
+            <a href="single-work.html">Trabajo Único</a>
+            <a href="blog.html">Blog</a>
+            <a href="about.html">Acerca de</a>
+        </div>
+    </nav>
+
+
+
+    <h1 class="page-title">Blog</h1>
+
+    <div class="content">
+    <div class="post-list">
+        <div class="post-item">
+            <h3>Creando un reproductor de música</h3>
+            <div class="info">
+                <h5>21 Jun 2025</h5>
+                <h5>|</h5>
+                <h5>Diseño, Maquetación</h5>
+            </div>
+            <p>Transforma la manera en que disfrutas la música con un reproductor moderno, interactivo y con una estética envolvente. ¡Descubre cómo crearlo desde cero!</p>
+
+            <div class="buttons">
+                <i class='bx bx-share'></i>
+                <i class='bx bx-link-alt'></i>
+                <i class='bx bx-copy'></i>
+                <i class='bx bx-bookmark-plus'></i>
+                <button>Leer Más</button>
+            </div>
+        </div>
+
+        <div class="post-item">
+            <h3>Creando un sistema de login</h3>
+            <div class="info">
+                <h5>5 Ene 2024</h5>
+                <h5>|</h5>
+                <h5>Diseño, UI, UX</h5>
+            </div>
+            <p>La seguridad y la estética van de la mano. Aprende a diseñar un sistema de login atractivo, con transiciones fluidas y una experiencia de usuario impecable.</p>
+
+            <div class="buttons">
+                <i class='bx bx-share'></i>
+                <i class='bx bx-link-alt'></i>
+                <i class='bx bx-copy'></i>
+                <i class='bx bx-bookmark-plus'></i>
+                <button>Leer Más</button>
+            </div>
+        </div>
+
+        <div class="post-item">
+            <h3>Creando un apartado del clima</h3>
+            <div class="info">
+                <h5>21 Aug 2024</h5>
+                <h5>|</h5>
+                <h5>Diseño, Maquetación</h5>
+            </div>
+            <p>Convierte la información meteorológica en una experiencia visual impactante. Diseña un sistema dinámico, preciso y con animaciones realistas.</p>
+
+            <div class="buttons">
+                <i class='bx bx-share'></i>
+                <i class='bx bx-link-alt'></i>
+                <i class='bx bx-copy'></i>
+                <i class='bx bx-bookmark-plus'></i>
+                <button>Leer Más</button>
+            </div>
+        </div>
+
+        <div class="post-item">
+            <h3>Creando una interfaz para un sitio de comida</h3>
+            <div class="info">
+                <h5>12 Ene 2024</h5>
+                <h5>|</h5>
+                <h5>Diseño, Maquetación</h5>
+            </div>
+            <p>Un diseño irresistible que despierta el apetito. Aprende a construir una interfaz visualmente deliciosa para un sitio web gastronómico profesional.</p>
+
+            <div class="buttons">
+                <i class='bx bx-share'></i>
+                <i class='bx bx-link-alt'></i>
+                <i class='bx bx-copy'></i>
+                <i class='bx bx-bookmark-plus'></i>
+                <button>Leer Más</button>
+            </div>
+        </div>
+
+        <div class="post-item">
+            <h3>Creando una interfaz para un juego</h3>
+            <div class="info">
+                <h5>25 Oct 2024</h5>
+                <h5>|</h5>
+                <h5>Diseño, Maquetación</h5>
+            </div>
+            <p>Sumérgete en el mundo del diseño interactivo. Construye una interfaz de juego inmersiva con efectos visuales impresionantes y transiciones fluidas.</p>
+
+            <div class="buttons">
+                <i class='bx bx-share'></i>
+                <i class='bx bx-link-alt'></i>
+                <i class='bx bx-copy'></i>
+                <i class='bx bx-bookmark-plus'></i>
+                <button>Leer Más</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <footer>
+<div class="social">
+    <a href="https://www.facebook.com/profile.php?id=100037639095912" target="_blank">
+        <i class='bx bxl-facebook-square'></i>
+    </a>
+    <a href="https://www.instagram.com/TU_USUARIO" target="_blank">
+        <i class='bx bxl-instagram'></i>
+    </a>
+    <a href="https://twitter.com/TU_USUARIO" target="_blank">
+        <i class='bx bxl-twitter'></i>
+    </a>
+    <a href="https://www.linkedin.com/in/TU_PERFIL" target="_blank">
+        <i class='bx bxl-linkedin-square'></i>
+    </a>
+    </div>
+    <p>Daniel Ramirez Flores ©2025, Todos los derechos reservados.</p>
+</footer>
+    <script>
+        
+        document.addEventListener("DOMContentLoaded", () => {
+            const sections = document.querySelectorAll(".section");
+        
+            const revealOnScroll = () => {
+                sections.forEach(section => {
+                    const sectionTop = section.getBoundingClientRect().top;
+                    if (sectionTop < window.innerHeight * 0.85) {
+                        section.classList.add("visible");
+                    }
+                });
+            };
+        
+            window.addEventListener("scroll", revealOnScroll);
+            revealOnScroll();
+        });
+        
+            </script>
+</body>
+
+</html>

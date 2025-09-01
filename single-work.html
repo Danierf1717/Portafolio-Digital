@@ -1,0 +1,94 @@
+<?php
+    include "db.php";
+    include "function.php";
+    session_start();
+?>
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>Página Única de Trabajo</title>
+</head>
+
+<body>
+
+ <nav>
+        <div class="logo">
+            <img src="assets/logo.png.jpeg" alt="Logo">
+            <a href="index.html">Portafolio profesional</a>
+        </div>
+        <div class="nav-links">
+            <a class="selected" href="principal.html">Inicio</a>
+            <a href="works.html">Trabajos</a>
+            <a href="single-work.html">Trabajo Único</a>
+            <a href="blog.html">Blog</a>
+            <a href="about.html">Acerca de</a>
+        </div>
+    </nav>
+
+    <h1 class="page-title">Diseñando Una Inteligencia Artificial</h1>
+
+    <div class="content">
+        <div class="work-info">
+            <div class="year-badge">2025</div>
+            <div class="category">
+                <p>Dashboard, Diseño de Experiencia de Usuario</p>
+            </div>
+        </div>
+
+        <p></p>
+
+        <img src="assets/Logo minimalista de GENESIS.png" alt="Post 1">
+
+        <h1>Prototipo V1</h1>
+        <h2>Etapa de Diseño Nombre Genesis v0.1</h2>
+        <h3>Uso solo para poder ilustrar el concepto de las animaciones en la interfaz de usuario.</h3>
+
+        <p>
+            Este prototipo tiene como objetivo demostrar las capacidades de la inteligencia artificial en la creación de interfaces de usuario dinámicas y atractivas.
+        </p>
+
+    </div>
+
+    <footer>
+<div class="social">
+    <a href="https://www.facebook.com/profile.php?id=100037639095912" target="_blank">
+        <i class='bx bxl-facebook-square'></i>
+    </a>
+    <a href="https://www.instagram.com/TU_USUARIO" target="_blank">
+        <i class='bx bxl-instagram'></i>
+    </a>
+    <a href="https://twitter.com/TU_USUARIO" target="_blank">
+        <i class='bx bxl-twitter'></i>
+    </a>
+    <a href="https://www.linkedin.com/in/TU_PERFIL" target="_blank">
+        <i class='bx bxl-linkedin-square'></i>
+    </a>
+    </div>
+    <p>Daniel Ramirez Flores ©2025, Todos los derechos reservados.</p>
+</footer>
+</body>
+<script>
+        
+document.addEventListener("DOMContentLoaded", () => {
+    const sections = document.querySelectorAll(".section");
+
+    const revealOnScroll = () => {
+        sections.forEach(section => {
+            const sectionTop = section.getBoundingClientRect().top;
+            if (sectionTop < window.innerHeight * 0.85) {
+                section.classList.add("visible");
+            }
+        });
+    };
+
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+});
+
+    </script>
+</html>

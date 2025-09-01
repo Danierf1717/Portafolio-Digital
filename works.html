@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>Pagina De Trabajos</title>
+</head>
+
+<body>
+ <nav>
+        <div class="logo">
+            <img src="assets/logo.png.jpeg" alt="Logo">
+            <a href="index.html">Portafolio profesional</a>
+        </div>
+        <div class="nav-links">
+            <a class="selected" href="principal.html">Inicio</a>
+            <a href="works.html">Trabajos</a>
+            <a href="single-work.html">Trabajo Único</a>
+            <a href="blog.html">Blog</a>
+            <a href="about.html">Acerca de</a>
+        </div>
+    </nav>
+
+
+
+    <h1 class="page-title">Trabajos</h1>
+
+    <div class="content">
+        <div class="works-list">
+            
+<div class="featured">
+    <div class="item">
+        <img src="assets/Flappy Web.png">
+        <div class="details">
+            <h3>Flappy Bird</h3>
+            <div class="item-info">
+                <div class="year-badge">2025</div>
+                <h4>Pagina Web de Flappy Bird</h4>
+            </div>
+            <p>Se creo una pagina web con el tema de Flappy Bird se hizo uso de los apartado historia que cuenta como se origino este juego,tambien cuenta con un Tutorial que explica como se puede jugar en caso de tenerlo y no tener experiencia,cuenta con los Datos que recopila toda la información de versiones futuras o actualizaciones</p>
+        </div>
+    </div>
+    <div class="item">
+        <img src="assets/Login Minimalista.png">
+        <div class="details">
+            <h3>Diseñando Formulario de Inicio de Sesión</h3>
+            <div class="item-info">
+                <div class="year-badge">2024</div>
+                <h4>Diseño de Login</h4>
+            </div>
+            <p>Un diseño siemple pero ala vez minimalista para poder ser lo mas estetico posible</p>
+        </div>
+    </div>
+    <div class="item">
+        <img src="assets/Reproductor de musica.png">
+        <div class="details">
+            <h3>Reproductor De Musica</h3>
+            <div class="item-info">
+                <div class="year-badge">2025</div>
+                <h4>Diseño UI</h4>
+            </div>
+            <p>Esta interfaz basada en un reproductor de musica se tomo de ejemplo ala famosa app Spotify, se creo mediante Flutter usan las librerias y extenciones como Vercel para poder almacenar la musica y guardarla en la nube y poder reproducirlas en la app mediante el uso de internet</p>
+        </div>
+    </div>
+    <div class="item">
+        <img src="assets/Lookmaxxing.png">
+        <div class="details">
+            <h3>Lookmaxxing</h3>
+            <div class="item-info">
+                <div class="year-badge">2025</div>
+                <h4>Pagina Web Sobre Lookmaxxing</h4>
+            </div>
+            <p>Esta pagina web trata de la importacia del Lookmaxxing que esto nos ayuda a saber cuanto podemos cambiar si una persona es poco atractivo en base de habitos buenos y una buena rutina puede alcanzar ese potencial que el Lookmaxxing da para ser mas atractivo</p>
+        </div>
+    </div>
+    <div class="item">
+        <img src="assets/App Flapy Bird.png">
+        <div class="details">
+            <h3>App de Flappy Bird</h3>
+            <div class="item-info">
+                <div class="year-badge">2025</div>
+                <h4>App Inventor Flappy Bird</h4>
+            </div>
+            <p>Esta aplicacion se creo apartir del juego flappy bird no es el original es un juego basado en ello se creo en App Inventor</p>
+        </div>
+    </div>
+    <div class="item">
+        <img src="assets/Torneo Dragon Ball.png">
+        <div class="details">
+            <h3>Torneo Dragon Ball</h3>
+            <div class="item-info">
+                <div class="year-badge">2024</div>
+                <h4>Base de datos Dragon Ball</h4>
+            </div>
+            <p>Esta pagina se hizo en PHP apartir de una Base De Datos en MySQL que nos permite similar un torneo del poder en el entorno de dragon ball</p>
+        </div>
+    </div>
+     <div class="item">
+        <img src="assets/Spa.png">
+        <div class="details">
+            <h3>Salon De Spa</h3>
+            <div class="item-info">
+                <div class="year-badge">2024</div>
+                <h4>Pagina Web De Un Salon De Spa</h4>
+            </div>
+            <p>Se creo una pagina web de un salon de Spa no esta del todo terminada ya que el que lo encargo no respeto las reglas y ni siquiera siguio en contacto para dar mas informacion de que mas se iba a hacer.</p>
+        </div>
+    </div>
+    
+</div>
+
+<footer>
+<div class="social">
+    <a href="https://www.facebook.com/profile.php?id=100037639095912" target="_blank">
+        <i class='bx bxl-facebook-square'></i>
+    </a>
+    <a href="https://www.instagram.com/TU_USUARIO" target="_blank">
+        <i class='bx bxl-instagram'></i>
+    </a>
+    <a href="https://twitter.com/TU_USUARIO" target="_blank">
+        <i class='bx bxl-twitter'></i>
+    </a>
+    <a href="https://www.linkedin.com/in/TU_PERFIL" target="_blank">
+        <i class='bx bxl-linkedin-square'></i>
+    </a>
+    </div>
+    <p>Daniel Ramirez Flores ©2025, Todos los derechos reservados.</p>
+</footer>
+<script>
+        
+document.addEventListener("DOMContentLoaded", () => {
+    const sections = document.querySelectorAll(".section");
+
+    const revealOnScroll = () => {
+        sections.forEach(section => {
+            const sectionTop = section.getBoundingClientRect().top;
+            if (sectionTop < window.innerHeight * 0.85) {
+                section.classList.add("visible");
+            }
+        });
+    };
+
+    window.addEventListener("scroll", revealOnScroll);
+    revealOnScroll();
+});
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>Inicio</title>
+</head>
+
+<body>
+    <div class="preloader"></div>
+
+ <nav>
+        <div class="logo">
+            <img src="assets/logo.png.jpeg" alt="Logo">
+            <a href="index.html">Portafolio profesional</a>
+        </div>
+        <div class="nav-links">
+            <a class="selected" href="principal.html">Inicio</a>
+            <a href="works.html">Trabajos</a>
+            <a href="single-work.html">Trabajo Único</a>
+            <a href="blog.html">Blog</a>
+            <a href="about.html">Acerca de</a>
+        </div>
+    </nav>
+
+
+    <div class="main">
+        <div class="info">
+            <h1>Hola, Soy Daniel <br> Y Soy Un Desarrollador Web</h1>
+            <p>llevo poco tiempo en esto de la programacion, me dedico basicamente en hacer los estilos y animaciones de las paginas webs para que sean  las mejores.</p>
+            
+            <button>Descargar resumen</button>
+        </div>
+        <img src="assets/Yo.jpeg">
+    </div>
+
+    <div class="recent">
+        <div class="header">
+            <h4>Publicaciones Recientes</h4>
+            <a href="blog.html">Ver todo</a>
+        </div>
+        <div class="posts">
+            <div class="post-item">
+                <h3>Creando un nuevo entorno para la digitalizacion</h3>
+                <div class="info">
+                    <h5>24 Feb 2025</h5>
+                    <h5>|</h5>
+                    <h5>Diseño, digitalizacion</h5>
+                </div>
+                <p>Esta pagina es creada para usos con fines al Desarrolo Web</p>
+            </div>
+            <div class="post-item">
+                <h3>Creando un sistema de diseño desde cero</h3>
+                <div class="info">
+                    <h5>5 Ene 2024</h5>
+                    <h5>|</h5>
+                    <h5>Diseño, UI, UX</h5>
+                </div>
+                <p>Cada interfaz esta hecha para la mejor experiencia posible</p>
+            </div>
+        </div>
+    </div>
+    
+
+    <div class="separator">
+        <h4>Trabajos Destacados</h4>
+    </div>
+    
+    <div class="featured">
+        <div class="item">
+            <img src="assets/JavaScrip.png">
+            <div class="details">
+                <h3>Capturas</h3>
+                <div class="item-info">
+                    <div class="year-badge">2023</div>
+                    <h4>JavaScript</h4>
+                </div>
+                <p>Se usa basicamente para que las animaciones se usen de manera correcta y que pueda ser mas efectiva ala hora de usarse</p>
+            </div>
+        </div>
+        <div class="item">
+            <img src="assets/Login Minimalista.png">
+            <div class="details">
+                <h3>Diseñando Formulario de Inicio de Sesión</h3>
+                <div class="item-info">
+                    <div class="year-badge">2024</div>
+                    <h4>Diseño de Login</h4>
+                </div>
+                <p>Un diseño siemple pero ala vez minimalista para poder ser lo mas estetico posible</p>
+            </div>
+        </div>
+        <div class="item">
+            <img src="assets/Logo minimalista de GENESIS.png">
+            <div class="details">
+                <h3>Nuestros Valores</h3>
+                <div class="item-info">
+                    <div class="year-badge">2025</div>
+                    <h4>Nuestros Valores</h4>
+                </div>
+                <p>- Calidad: Nos esforzamos por ofrecer los mejores tratamientos y productos. <br>
+                - Compromiso: Estamos dedicados a la satisfacción de nuestros clientes. <br>
+                - Respeto: Valoramos a cada cliente y su bienestar. <br>
+                - Innovación: Buscamos constantemente nuevas técnicas y tratamientos para mejorar tu experiencia.</p>
+            </div>
+            <a href="works.html" class="about__details-link">
+                <button class="about__details-button">Descubre Más</button>
+            </a>
+            
+        </div>
+    </div>
+    
+   <footer>
+<div class="social">
+    <a href="https://www.facebook.com/profile.php?id=100037639095912" target="_blank">
+        <i class='bx bxl-facebook-square'></i>
+    </a>
+    <a href="https://www.instagram.com/TU_USUARIO" target="_blank">
+        <i class='bx bxl-instagram'></i>
+    </a>
+    <a href="https://twitter.com/TU_USUARIO" target="_blank">
+        <i class='bx bxl-twitter'></i>
+    </a>
+    <a href="https://www.linkedin.com/in/TU_PERFIL" target="_blank">
+        <i class='bx bxl-linkedin-square'></i>
+    </a>
+    </div>
+    <p>Daniel Ramirez Flores ©2025, Todos los derechos reservados.</p>
+</footer>
+    <script>
+        // Preloader
+        window.addEventListener('load', () => {
+            const preloader = document.querySelector('.preloader');
+            setTimeout(() => {
+                preloader.classList.add('hidden');
+            }, 2000); // Adjust time as needed
+        });
+
+        // Page transitions
+        document.addEventListener("DOMContentLoaded", () => {
+            const sections = document.querySelectorAll(".section");
+
+            const revealOnScroll = () => {
+                sections.forEach(section => {
+                    const sectionTop = section.getBoundingClientRect().top;
+                    if (sectionTop < window.innerHeight * 0.85) {
+                        section.classList.add("visible");
+                    }
+                });
+            };
+
+            window.addEventListener("scroll", revealOnScroll);
+            revealOnScroll();
+
+            // Handle navigation links for fade-out
+            const links = document.querySelectorAll('a[href]');
+            links.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    if (link.href !== window.location.href) {
+                        e.preventDefault();
+                        document.body.classList.add('fade-out');
+                        setTimeout(() => {
+                            window.location.href = link.href;
+                        }, 500);
+                    }
+                });
+            });
+        });
+    </script>
+    </body>
+    </html>
+    

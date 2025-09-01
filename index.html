@@ -1,0 +1,99 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Iniciar Sesión</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="css/stylelogin.css">
+</head>
+<body>
+    <div class="preloader"></div>
+    <nav>
+        <div class="logo">
+            <img src="assets/logo.png.jpeg" alt="Logo">
+            <a href="index.html">Portafolio profesional</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h1>Iniciar Sesión</h1>
+         
+        
+        <div class="social-login">
+            <button onclick="window.location.href='login_google.php'">
+                <i class='bx bxl-google'></i> Ingresar con Google
+            </button>
+            <button onclick="window.location.href='login_apple.php'">
+                <i class='bx bxl-apple'></i> Ingresar con Apple
+            </button>
+        </div>
+
+        <div class="divider">
+            <div class="line"></div>
+            <p>O</p>
+            <div class="line"></div>
+        </div>
+
+        <form action="index.html" method="POST">
+            <label for="email">Correo Electrónico:</label>
+            <div class="custome-input">
+                <input type="email" name="email" placeholder="Tu correo" required>
+                <i class='bx bx-at'></i>
+            </div>
+
+            <label for="password">Contraseña:</label>
+            <div class="custome-input">
+                <input type="password" name="password" placeholder="Tu contraseña" required>
+                <i class='bx bx-lock-alt'></i>
+            </div>
+           <a href="principal.html"><button class="login" type="submit" name="login">Iniciar Sesión
+          </button></a>
+
+            <div class="links">
+                <a href="#">¿Olvidaste tu contraseña?</a>
+                <a href="registro.html">Crear una cuenta</a>
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        <div class="socials">
+            <i class='bx bxl-facebook-square'></i>
+            <i class='bx bxl-instagram'></i>
+            <i class='bx bxl-twitter'></i>
+            <i class='bx bxl-linkedin-square'></i>
+        </div>
+       <p>Daniel Ramirez Flores ©2025, Todos los derechos reservados.</p>
+    </footer>
+    <script>
+        // Preloader
+        window.addEventListener('load', () => {
+            const preloader = document.querySelector('.preloader');
+            setTimeout(() => {
+                preloader.classList.add('hidden');
+            }, 2000); // Adjust time as needed
+        });
+
+        // Page transitions
+        document.addEventListener("DOMContentLoaded", () => {
+            // Handle navigation links for fade-out
+            const links = document.querySelectorAll('a[href]');
+            links.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    if (link.href !== window.location.href) {
+                        e.preventDefault();
+                        document.body.classList.add('fade-out');
+                        setTimeout(() => {
+                            window.location.href = link.href;
+                        }, 500);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+

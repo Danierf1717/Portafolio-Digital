@@ -1,0 +1,80 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>Pagina Acerca de mi</title>
+</head>
+
+<body>
+   <nav>
+        <div class="logo">
+            <img src="assets/logo.png.jpeg" alt="Logo">
+            <a href="index.html">Portafolio profesional</a>
+        </div>
+        <div class="nav-links">
+            <a class="selected" href="principal.html">Inicio</a>
+            <a href="works.html">Trabajos</a>
+            <a href="single-work.html">Trabajo Único</a>
+            <a href="blog.html">Blog</a>
+            <a href="about.html">Acerca de</a>
+        </div>
+    </nav>
+
+    <h1 class="page-title">Acerca de</h1>
+
+    <div class="content">
+        <div class="container">
+            <img src="assets/Yo.jpeg">
+            <div class="item-info">
+                <h2>Soy Daniel Ramirez</h2>
+                <p>Naci el 13 de Agosto del Año 2006 En Mexico,actualmente estudio la universidad no llevo mucho tiempo en esto de la programacion solo tengo 3 años en esto pero me gusta lo que hago y me motiva a mas a hacer todo lo que tenga que ver con el diseño,animaciones y todo lo que tenga que ver con el Front-end</p>
+                <p class="email">Contáctame: danielramirezflore@gmail.com</p>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+<div class="social">
+    <a href="https://www.facebook.com/profile.php?id=100037639095912" target="_blank">
+        <i class='bx bxl-facebook-square'></i>
+    </a>
+    <a href="https://www.instagram.com/TU_USUARIO" target="_blank">
+        <i class='bx bxl-instagram'></i>
+    </a>
+    <a href="https://twitter.com/TU_USUARIO" target="_blank">
+        <i class='bx bxl-twitter'></i>
+    </a>
+    <a href="https://www.linkedin.com/in/TU_PERFIL" target="_blank">
+        <i class='bx bxl-linkedin-square'></i>
+    </a>
+    </div>
+    <p>Daniel Ramirez Flores ©2025, Todos los derechos reservados.</p>
+</footer>
+    <script>
+        
+        document.addEventListener("DOMContentLoaded", () => {
+            const sections = document.querySelectorAll(".section");
+        
+            const revealOnScroll = () => {
+                sections.forEach(section => {
+                    const sectionTop = section.getBoundingClientRect().top;
+                    if (sectionTop < window.innerHeight * 0.85) {
+                        section.classList.add("visible");
+                    }
+                });
+            };
+        
+            window.addEventListener("scroll", revealOnScroll);
+            revealOnScroll();
+        });
+        
+            </script>
+</body>
+
+</html>
